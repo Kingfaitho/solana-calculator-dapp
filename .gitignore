@@ -1,1 +1,4 @@
-node_modules/\ntarget/\n.anchor/\n.env
+node_modules/
+target/
+.anchor/
+.env
