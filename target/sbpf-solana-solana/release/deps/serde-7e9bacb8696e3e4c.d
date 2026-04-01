@@ -1,0 +1,14 @@
+/home/bigfaitho/mycalculatordapp/target/sbpf-solana-solana/release/deps/serde-7e9bacb8696e3e4c.d: /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/bigfaitho/mycalculatordapp/target/sbpf-solana-solana/release/build/serde-9799c36a4826e1df/out/private.rs
+
+/home/bigfaitho/mycalculatordapp/target/sbpf-solana-solana/release/deps/libserde-7e9bacb8696e3e4c.rlib: /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/bigfaitho/mycalculatordapp/target/sbpf-solana-solana/release/build/serde-9799c36a4826e1df/out/private.rs
+
+/home/bigfaitho/mycalculatordapp/target/sbpf-solana-solana/release/deps/libserde-7e9bacb8696e3e4c.rmeta: /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/bigfaitho/mycalculatordapp/target/sbpf-solana-solana/release/build/serde-9799c36a4826e1df/out/private.rs
+
+/home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/bigfaitho/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/bigfaitho/mycalculatordapp/target/sbpf-solana-solana/release/build/serde-9799c36a4826e1df/out/private.rs:
+
+# env-dep:OUT_DIR=/home/bigfaitho/mycalculatordapp/target/sbpf-solana-solana/release/build/serde-9799c36a4826e1df/out
